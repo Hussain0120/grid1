@@ -1,0 +1,58 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: white;
+    }
+    .container {
+      display: flex;
+      gap: 6px;
+      padding: 6px;
+      height: 98vh;
+    }
+    .col {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .box {
+      background-color: #8dc63f;
+      color: white;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-end;
+      padding: 6px 8px;
+    }
+
+    .col1 .box { flex: 1; }
+
+    .col2 .box1 { flex: 2; }
+    .col2 .box2 { flex: 1; }
+
+    .col3 .box1 { flex: 2; }
+    .col3 .box2 { flex: 2; }
+    .col3 .box3 { flex: 1; }
+
+    .col4 .box1 { flex: 2; }
+    .col4 .box2 { flex: 2; }
+    .col4 .box3 { flex: 2; }
+    .col4 .box4 { flex: 1; }
+
+    .col5 .box1 { flex: 2; }
+    .col5 .box2 { flex: 2; }
+    .col5 .box3 { flex: 2; }
+    .col5 .box4 { flex: 1; }
+    .col5 .box5 { flex: 1; }
+    .col5 .box6 { flex: 1; }
+
+
+    .col6 .box { flex: 1; }
+
+    
